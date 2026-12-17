@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odovira – Viên đánh răng trà xanh · Toothpaste tablets, green tea</title>
+<meta name="claude:search" content="A bilingual (Vietnamese and English) brand website for Odovira, a student concept for toothpaste tablets used when brushing away from home. It has a home page with products, values, ingredients, pre-order demo and FAQ, and a separate brand story page. Calm green-tea palette, serif headings, laid out like a skincare brand site. Also called a landing page or brand story page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1f3a2b;--tea:#6b8f4e;--leaf:#e3ebd6;--cream:#f6f3ea;--paper:#fffdf8;--clay:#b5532b;--muted:#5a6a5f;--line:#d9d6c8;--r:18px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--forest);background:var(--cream);line-height:1.65;font-size:16px}
+h1,h2,h3,.serif{font-family:Lora,Georgia,"Times New Roman",serif;font-weight:600;line-height:1.25;margin:0 0 .5em}
+h1{font-size:clamp(2rem,5vw,3.4rem)}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}
+h3{font-size:1.2rem}
+p{margin:0 0 1em}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+.skip{position:absolute;left:-999px;top:0;background:var(--forest);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.alt{background:var(--paper)}
+.dark{background:var(--forest);color:#f3f0e4}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tea);font-weight:600;margin-bottom:.8em}
+.dark .eyebrow{color:#b9d19c}
+.center{text-align:center}
+.lead{font-size:1.1rem;max-width:720px}
+.center .lead{margin-left:auto;margin-right:auto}
+
+/* language modes: one language at a time */
+[data-lang="vi"] .en{display:none!important}
+[data-lang="en"] .vi{display:none!important}
+.stack>.vi,.stack>.en{display:block}
+
+/* top */
+.notice{background:var(--forest);color:#f3f0e4;font-size:.85rem;text-align:center;padding:8px 14px}
+header.site{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;max-width:1160px;margin:0 auto;flex-wrap:wrap}
+.logo{text-decoration:none;display:block;line-height:1.1}
+.logo b{font-family:Lora,Georgia,serif;font-size:1.7rem;letter-spacing:.02em;display:block}
+.logo small{font-size:.68rem;color:var(--muted);letter-spacing:.04em}
+nav ul{list-style:none;display:flex;gap:4px 22px;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.92rem;font-weight:500;padding:6px 0;border-bottom:2px solid transparent;display:inline-block}
+nav a:hover,nav a[aria-current="page"]{border-bottom-color:var(--tea)}
+.tools{display:flex;gap:10px;align-items:center}
+.seg{display:inline-flex;border:1.5px solid var(--forest);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:transparent;font:inherit;font-size:.78rem;padding:6px 11px;cursor:pointer;color:var(--forest)}
+.seg button[aria-pressed="true"]{background:var(--forest);color:#fff}
+.btn{display:inline-block;border:2px solid var(--forest);background:var(--forest);color:#fff;border-radius:999px;padding:12px 24px;font:inherit;font-weight:600;font-size:.95rem;text-decoration:none;cursor:pointer;line-height:1.35;text-align:center}
+.btn:hover{background:#2c5039}
+.btn.ghost{background:transparent;color:var(--forest)}
+.btn.ghost:hover{background:var(--leaf)}
+.btn.sm{padding:8px 16px;font-size:.85rem}
+.dark .btn{background:#f3f0e4;color:var(--forest);border-color:#f3f0e4}
+.dark .btn.ghost{background:transparent;color:#f3f0e4}
+
+
+/* hero */
+.hero{padding:56px 0 64px;background:linear-gradient(180deg,var(--leaf),var(--cream))}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.slogan{font-size:clamp(1.9rem,4.6vw,3.2rem);margin-bottom:.35em}
+.promise{display:inline-block;background:var(--paper);border:1.5px solid var(--tea);border-radius:var(--r);padding:16px 20px;margin:12px 0 22px}
+.promise .tag{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tea);font-weight:600;display:block;margin-bottom:4px}
+.promise .line{font-family:Lora,Georgia,serif;font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.art{background:var(--paper);border-radius:28px;padding:18px;border:1px solid var(--line)}
+.cap{font-size:.76rem;color:var(--muted);text-align:center;margin-top:8px}
+
+/* strip */
+.strip{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+.strip ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.strip li{font-size:.9rem;font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.strip i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;font-style:normal;color:var(--tea);font-weight:700}
+
+/* cards */
+.cards{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:34px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.alt .card{background:var(--cream)}
+.card .ico{width:46px;height:46px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px}
+.price{font-family:Lora,Georgia,serif;font-size:1.9rem;font-weight:600;margin:.1em 0 .2em}
+.chip{display:inline-block;font-size:.72rem;font-weight:600;background:var(--leaf);color:var(--forest);border-radius:999px;padding:3px 10px;margin-bottom:12px}
+.chip.warn{background:#f7e3d6;color:#7a3416}
+.pack ul{padding-left:1.1em;margin:0 0 1em}
+.pack li{margin-bottom:.3em}
+.pack .btnrow{margin-top:14px}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.rev>:first-child{order:2}
+.ph{aspect-ratio:4/3;border-radius:var(--r);background:repeating-linear-gradient(45deg,var(--leaf),var(--leaf) 14px,#edf2e3 14px,#edf2e3 28px);border:1.5px dashed var(--tea);display:grid;place-items:center;text-align:center;padding:18px;color:var(--muted);font-size:.85rem}
+.ph b{display:block;font-size:2.4rem;margin-bottom:6px}
+
+/* usp */
+.usp-quote{font-family:Lora,Georgia,serif;font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.2;margin:.2em 0 .3em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:30px 0 8px}
+.stat{text-align:center;padding:18px;border-radius:var(--r);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+.stat b{font-family:Lora,Georgia,serif;font-size:2.4rem;display:block}
+.fine{font-size:.78rem;color:var(--muted)}
+.dark .fine{color:#b9c6ad}
+
+/* table */
+.tablewrap{overflow-x:auto;margin-top:26px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--leaf);font-size:.8rem;letter-spacing:.04em}
+tr:last-child td{border-bottom:0}
+
+/* steps */
+.steps{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s;margin-top:30px;padding:0;list-style:none}
+.steps li{position:relative;padding:22px 22px 22px 22px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r)}
+.steps li::before{counter-increment:s;content:counter(s);font-family:Lora,Georgia,serif;font-size:2rem;color:var(--tea);display:block;line-height:1;margin-bottom:8px}
+.timeline{list-style:none;padding:0;margin:26px 0;display:grid;gap:0}
+.timeline li{display:grid;grid-template-columns:34px 1fr;gap:14px;padding-bottom:18px;position:relative}
+.timeline li::before{content:"";position:absolute;left:16px;top:30px;bottom:0;width:2px;background:var(--line)}
+.timeline li:last-child::before{display:none}
+.timeline .dot{width:34px;height:34px;border-radius:50%;background:var(--forest);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:600}
+
+/* form */
+form.demo{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:grid;gap:14px}
+label{font-size:.85rem;font-weight:600;display:block;margin-bottom:4px}
+input,select{width:100%;font:inherit;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--forest)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.msg{display:none;background:var(--leaf);border-left:4px solid var(--tea);padding:12px 14px;border-radius:10px;font-weight:500}
+.msg.show{display:block}
+
+/* faq */
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--tea)}
+details[open] summary::after{content:"–"}
+details .ans{padding-bottom:14px}
+
+/* story page */
+.story-hero{padding:80px 0 56px;text-align:center;background:linear-gradient(180deg,var(--leaf),var(--cream))}
+.chapter{padding:56px 0}
+.chapter .num{font-family:Lora,Georgia,serif;font-size:3rem;color:var(--tea);line-height:1}
+.pull{border-left:5px solid var(--tea);padding:6px 0 6px 22px;font-family:Lora,Georgia,serif;font-size:1.5rem;margin:24px 0}
+.signoff{text-align:center;padding:64px 0}
+
+/* footer */
+footer{background:var(--forest);color:#e9e5d4;padding:56px 0 28px;font-size:.9rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h4{font-family:Lora,Georgia,serif;margin:0 0 10px;font-size:1.05rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:6px}
+footer .legal{border-top:1px solid rgba(255,255,255,.2);margin-top:30px;padding-top:18px;font-size:.8rem}
+
+.page{display:none}
+.page.on{display:block}
+
+@media (max-width:860px){
+ .hero .grid,.split,footer .cols{grid-template-columns:1fr}
+ .split.rev>:first-child{order:0}
+ .strip ul{grid-template-columns:1fr 1fr}
+ .stats{grid-template-columns:1fr}
+ section{padding:52px 0}
+ .two{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-lang="vi">
+<a class="skip" href="#main"><span class="vi">Bỏ qua đến nội dung</span><span class="en">Skip to content</span></a>
+
+<div class="notice">
+  <span class="vi">Bản demo cho bài tập lớp GCS6 · Odovira là ý tưởng khởi nghiệp của sinh viên, chưa có cửa hàng và chưa bán sản phẩm.</span>
+  <span class="en">Class demo for GCS6 · Odovira is a student business concept; no store, no products sold.</span>
+</div>
+
+<header class="site">
+  <div class="bar">
+    <a class="logo" href="#home" data-go="home" aria-label="Odovira">
+      <b>Odovira</b>
+      <small><span class="vi">viên đánh răng trà xanh</span><span class="en">toothpaste tablets, green tea</span></small>
+    </a>
+    <nav aria-label="Menu">
+      <ul>
+        <li><a href="#home" data-nav="home"><span class="vi">Trang chủ</span><span class="en">Home</span></a></li>
+        <li><a href="#story" data-nav="story"><span class="vi">Câu chuyện thương hiệu</span><span class="en">Our story</span></a></li>
+        <li><a href="#products" data-nav="products"><span class="vi">Sản phẩm</span><span class="en">Products</span></a></li>
+        <li><a href="#promise" data-nav="promise"><span class="vi">Lời hứa</span><span class="en">Promise</span></a></li>
+        <li><a href="#inside" data-nav="inside"><span class="vi">Thành phần</span><span class="en">Ingredients</span></a></li>
+        <li><a href="#preorder" data-nav="preorder"><span class="vi">Đặt trước</span><span class="en">Pre-order</span></a></li>
+        <li><a href="#help" data-nav="help"><span class="vi">Hỗ trợ</span><span class="en">Help</span></a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Ngôn ngữ / Language">
+        <button type="button" data-set="vi" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" data-set="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HOME ================= -->
+<div class="page on" id="page-home">
+
+<section class="hero" aria-labelledby="h-slogan">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow stack"><span class="vi">Viên đánh răng cho lúc ra ngoài</span><span class="en">Toothpaste tablets for brushing away from home</span></div>
+      <h1 class="slogan stack" id="h-slogan"><span class="vi">Gọn túi người đi.<br>Xanh đất người Việt.</span><span class="en">Light on your pack,<br>green on Vietnam's track.</span></h1>
+      <div class="promise">
+        <span class="tag stack"><span class="vi">Lời hứa của sản phẩm</span><span class="en">Our promise</span></span>
+        <div class="line stack"><span class="vi">Khô trong túi, tan trong miệng.</span><span class="en">Dry in your bag. Melts in your mouth.</span></div>
+        <div class="fine stack"><span class="vi">Và tạo bọt khi bạn chải răng.</span><span class="en">And it foams when you brush.</span></div>
+      </div>
+      <p class="vi lead">Odovira là viên đánh răng nhỏ gọn, mang theo mỗi khi bạn rời nhà. Ở nhà, bạn cứ dùng tuýp bạn thích. Khi ra ngoài, mang Odovira.</p>
+      <p class="en lead">Odovira is a small toothpaste tablet to carry whenever you leave home. At home, use the tube you like. When you go out, carry Odovira.</p>
+      <div class="ctas">
+        <a class="btn stack" href="#preorder" data-nav="preorder"><span class="vi">Đặt trước gói Starter · 119.000đ</span><span class="en">Pre-order the Starter · 119,000 VND</span></a>
+        <a class="btn ghost stack" href="#try" data-nav="try"><span class="vi">Thử miễn phí tại pop-up</span><span class="en">Try it free at a pop-up</span></a>
+      </div>
+    </div>
+    <div>
+      <div class="art">
+        <svg viewBox="0 0 440 360" role="img" aria-label="Minh họa hộp 60 viên, hộp du lịch 14 viên và các viên đánh răng / Illustration of a 60-tablet jar, a 14-tablet travel box and tablets">
+          <rect x="0" y="0" width="440" height="360" rx="22" fill="#e3ebd6"/>
+          <ellipse cx="220" cy="318" rx="170" ry="16" fill="#cbd8b8"/>
+          <g>
+            <rect x="70" y="120" width="140" height="190" rx="22" fill="#fffdf8" stroke="#1f3a2b" stroke-width="3"/>
+            <rect x="62" y="84" width="156" height="48" rx="14" fill="#6b8f4e" stroke="#1f3a2b" stroke-width="3"/>
+            <text x="140" y="232" text-anchor="middle" font-family="Lora,Georgia,serif" font-size="26" fill="#1f3a2b" font-weight="600">Odovira</text>
+            <text x="140" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5a6a5f">60</text>
+            <path d="M120 175c10-22 34-26 44-20-4 22-26 32-44 20z" fill="#6b8f4e"/>
+          </g>
+          <g>
+            <rect x="250" y="196" width="130" height="114" rx="16" fill="#fffdf8" stroke="#1f3a2b" stroke-width="3"/>
+            <rect x="250" y="196" width="130" height="34" rx="12" fill="#1f3a2b"/>
+            <text x="315" y="262" text-anchor="middle" font-family="Lora,Georgia,serif" font-size="18" fill="#1f3a2b" font-weight="600">Travel</text>
+            <text x="315" y="284" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5a6a5f">14</text>
+          </g>
+          <g fill="#fffdf8" stroke="#1f3a2b" stroke-width="2.5">
+            <circle cx="262" cy="150" r="15"/><circle cx="300" cy="164" r="15"/><circle cx="338" cy="146" r="15"/><circle cx="372" cy="170" r="15"/>
+          </g>
+          <g fill="none" stroke="#6b8f4e" stroke-width="2" stroke-linecap="round"><path d="M258 150h8M296 164h8M334 146h8M368 170h8"/></g>
+        </svg>
+      </div>
+      <p class="cap"><span class="vi">Hình minh họa của nhóm, chưa phải ảnh sản phẩm.</span><span class="en"> Team illustration, not a product photo.</span></p>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <ul>
+      <li><i>✓</i><span class="stack"><span class="vi">Giao toàn quốc, đã gồm trong giá Starter</span><span class="en">Delivery in Vietnam included in the Starter price</span></span></li>
+      <li><i>✓</i><span class="stack"><span class="vi">Hộp du lịch 14 viên đi kèm trong giá</span><span class="en">14-tablet travel box included in the price</span></span></li>
+      <li><i>✓</i><span class="stack"><span class="vi">Mã QR ghi đủ thành phần</span><span class="en">QR code lists every ingredient</span></span></li>
+      <li><i>✓</i><span class="stack"><span class="vi">Đổi trả nếu viên vỡ hoặc ẩm khi nhận</span><span class="en">Exchange if tablets arrive broken or damp</span></span></li>
+    </ul>
+  </div>
+</div>
+
+<section id="products" aria-labelledby="h-products">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow stack"><span class="vi">Sản phẩm</span><span class="en">Products</span></div>
+      <h2 id="h-products" class="stack"><span class="vi">Hai gói, một lời hứa</span><span class="en">Two packs, one promise</span></h2>
+      <p class="vi lead">Odovira đắt hơn kem tuýp, và chúng mình nói thẳng như vậy. Bạn trả cho một hộp khô, luôn sẵn trong túi.</p>
+      <p class="en lead">Odovira costs more than a tube, and we say so. You pay for a dry box that is always ready in your bag.</p>
+    </div>
+    <div class="cards">
+      <article class="card pack">
+        <span class="chip warn stack"><span class="vi">Ý tưởng, chưa sản xuất</span><span class="en">Concept, not yet made</span></span>
+        <h3 class="stack"><span class="vi">Gói Starter</span><span class="en">Starter pack</span></h3>
+        <div class="price stack"><span class="vi">119.000đ</span><span class="en">119,000 VND</span></div>
+        <ul>
+          <li><span class="vi">Hộp 60 viên và hộp du lịch 14 viên đi kèm trong giá: 74 viên, một giá.</span><span class="en"> 60-tablet jar and a 14-tablet travel box included in the price: 74 tablets, one price.</span></li>
+          <li><span class="vi">Khoảng 1.610đ mỗi viên.</span><span class="en"> About 1,610 VND per tablet.</span></li>
+          <li><span class="vi">Giao toàn quốc, đã gồm trong giá.</span><span class="en"> Delivery in Vietnam included.</span></li>
+          <li><span class="vi">Hộp tái chế, gói hút ẩm, mã QR thành phần.</span><span class="en"> Recycled-plastic jar, desiccant sachet, ingredient QR code.</span></li>
+        </ul>
+        <div class="btnrow"><a class="btn sm stack" href="#preorder" data-nav="preorder"><span class="vi">Đặt trước (demo)</span><span class="en">Pre-order (demo)</span></a></div>
+      </article>
+      <article class="card pack">
+        <span class="chip stack"><span class="vi">Bán lẻ sau khi ra mắt</span><span class="en">Sold separately after launch</span></span>
+        <h3 class="stack"><span class="vi">Refill – túi 60 viên</span><span class="en">Refill – 60-tablet pouch</span></h3>
+        <div class="price stack"><span class="vi">85.000đ</span><span class="en">85,000 VND</span></div>
+        <ul>
+          <li><span class="vi">Đủ dùng khoảng một tháng nếu chải 2 lần mỗi ngày.</span><span class="en"> About one month at two brushings a day.</span></li>
+          <li><span class="vi">Giao miễn phí từ 2 túi mỗi đơn; đặt 1 túi thì khách trả phí giao.</span><span class="en"> Free delivery from 2 pouches per order; a single pouch pays delivery.</span></li>
+          <li><span class="vi">Đổ vào hộp cũ, không cần mua hộp mới.</span><span class="en"> Refills your existing jar, no new jar needed.</span></li>
+        </ul>
+        <div class="btnrow"><a class="btn ghost sm stack" href="#help" data-nav="help"><span class="vi">Xem giao hàng và đổi trả</span><span class="en">See delivery and exchange</span></a></div>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🍃</div>
+        <h3 class="stack"><span class="vi">Ở nhà dùng tuýp. Ra ngoài mang Odovira.</span><span class="en">Tube at home. Odovira when you go out.</span></h3>
+        <p class="vi">Odovira đi cùng kem tuýp chứ không thay kem tuýp. Ai thấy hợp thì dùng thêm ở nhà.</p>
+        <p class="en">Odovira sits beside your tube, it does not replace it. If you like it, you can use it at home too.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" aria-labelledby="h-storytease">
+  <div class="wrap split">
+    <div class="ph" role="img" aria-label="Chỗ đặt ảnh đội ngũ hoặc ảnh chuyến đi / Placeholder for a team or trip photo"><div><b>🧳</b><span class="vi">Ảnh mẫu thử và chuyến đi của nhóm</span><br><span class="en">Team prototype and trip photo</span></div></div>
+    <div>
+      <div class="eyebrow stack"><span class="vi">Câu chuyện thương hiệu</span><span class="en">Our story</span></div>
+      <h2 id="h-storytease" class="stack"><span class="vi">Từ một chiếc túi xếp vội trước chuyến đi</span><span class="en">From a bag packed in a hurry</span></h2>
+      <p class="vi">Odovira bắt đầu từ một câu hỏi rất nhỏ của nhóm sinh viên: sao mang kem đánh răng đi xa lại phiền đến vậy? Trong 45 bạn mình hỏi, 19 trên 39 bạn từng đi qua đêm đã quên mang kem.</p>
+      <p class="en">Odovira started with a small question from a student team: why is carrying toothpaste so annoying? Of the 39 travellers among the 45 people we asked, 19 had forgotten it.</p>
+      <a class="btn stack" href="#story" data-go="story"><span class="vi">Đọc câu chuyện thương hiệu</span><span class="en">Read our brand story</span></a>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-values">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow stack"><span class="vi">Điều chúng mình giữ</span><span class="en">What we hold to</span></div>
+      <h2 id="h-values" class="stack"><span class="vi">Bốn cam kết của Odovira</span><span class="en">Four commitments</span></h2>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="ico" aria-hidden="true">✍️</div><h3 class="stack"><span class="vi">Nói thật</span><span class="en">Honest labels</span></h3><p class="vi">Nhãn và mã QR ghi đủ thành phần. Chúng mình chỉ nói điều nhãn chứng minh được, và nói rõ điều chưa kiểm nghiệm.</p><p class="en">Label and QR code list every ingredient. We only say what the label can prove, and we say what is not yet tested.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🎒</div><h3 class="stack"><span class="vi">Khô và gọn</span><span class="en">Dry and light</span></h3><p class="vi">Viên nén chắc, đựng trong hộp kín có gói hút ẩm. Đây là tiêu chuẩn nhóm đặt cho xưởng, chưa phải kết quả thử.</p><p class="en">A hard tablet in a sealed jar with a desiccant sachet. These are standards we set for the manufacturer, not test results.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🍵</div><h3 class="stack"><span class="vi">Hương vị Việt</span><span class="en">Vietnamese flavours</span></h3><p class="vi">Trà xanh là vị chính, thêm bạc hà cho cảm giác mát. Chúng mình sẽ hỏi bạn ở buổi dùng thử xem vị đã hợp chưa.</p><p class="en">Green tea is the main flavour, with mint for a cool feel. We will ask you at trials whether the taste works.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">♻️</div><h3 class="stack"><span class="vi">Hộp nhựa tái chế</span><span class="en">Recycled-plastic jar</span></h3><p class="vi">Hộp làm từ nhựa tái chế là cam kết của nhóm. Hộp vẫn là nhựa, nên chúng mình không nói “không nhựa”.</p><p class="en">The jar is made from recycled plastic, a team commitment. It is still plastic, so we never say “plastic-free”.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="promise" aria-labelledby="h-promise">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow stack"><span class="vi">Lời hứa của sản phẩm</span><span class="en">The product promise</span></div>
+      <h2 id="h-promise" class="usp-quote stack"><span class="vi">Khô trong túi,<br>tan trong miệng.</span><span class="en">Dry in your bag.<br>Melts in your mouth.</span></h2>
+      <p class="vi lead">Một viên nén chắc không bị bóp ra như kem khi vali bị đè, rồi tan thành bọt khi gặp nước bọt hoặc nước và bạn chải răng.</p>
+      <p class="en lead">A hard tablet cannot be squeezed out like paste when a suitcase is packed tight. It melts into foam when it meets saliva or water and you brush.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>71%</b><span class="stack"><span class="vi">chọn “nhỏ gọn” trong ba điều quan trọng nhất</span><span class="en">put “compact” in their top three</span></span></div>
+      <div class="stat"><b>44%</b><span class="stack"><span class="vi">chọn “không chảy, không bẩn đồ”</span><span class="en">put “no leaks, no mess” in their top three</span></span></div>
+      <div class="stat"><b>49%</b><span class="stack"><span class="vi">người từng đi xa đã quên mang kem</span><span class="en">of travellers have forgotten toothpaste</span></span></div>
+    </div>
+    <p class="fine center"><span class="vi">Khảo sát của nhóm, 45 người, tháng 12/2026, mẫu thuận tiện; phần trăm tính trên 45 người, riêng số người quên mang kem tính trên 39 người từng đi qua đêm.</span><span class="en"> Team survey, 45 people, Dec 2026, convenience sample; percentages are of 45, except forgotten toothpaste, which is of the 39 who travelled overnight.</span></p>
+
+    <h3 class="center stack" style="margin-top:44px"><span class="vi">Bốn tiêu chuẩn nhóm đặt cho xưởng, chưa kiểm nghiệm</span><span class="en">Four standards we set for our manufacturer, not yet tested</span></h3>
+    <div class="cards">
+      <div class="card" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2)"><h3 class="stack"><span class="vi">Không vụn khi bị đè</span><span class="en">No crumbling under pressure</span></h3><p class="vi">Độ mài mòn không quá 1,0% khối lượng.</p><p class="en">Friability not above 1.0% of weight.</p></div>
+      <div class="card" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2)"><h3 class="stack"><span class="vi">Khô khi trời ẩm</span><span class="en">Dry in humid weather</span></h3><p class="vi">Để hở 24 giờ ở 30°C, độ ẩm 75% vẫn khô, không dính tay.</p><p class="en">Left open 24 hours at 30°C and 75% humidity, still dry and not sticky.</p></div>
+      <div class="card" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2)"><h3 class="stack"><span class="vi">Tạo bọt nhanh</span><span class="en">Foams quickly</span></h3><p class="vi">Tạo bọt rõ trong 30 giây đầu khi nhai và chải.</p><p class="en">Clear foam within the first 30 seconds of chewing and brushing.</p></div>
+      <div class="card" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2)"><h3 class="stack"><span class="vi">Dễ chịu khi nhai</span><span class="en">Pleasant to chew</span></h3><p class="vi">Dưới 40% người dùng thử ở pop-up không thích kết cấu viên.</p><p class="en">Fewer than 40% of pop-up triers dislike the texture.</p></div>
+    </div>
+    <p class="vi center lead">Lô nào không đạt thì không bán. Viên vẫn sẽ tan khi gặp nước, kể cả tay ướt, nên lời hứa là “khô trong túi”, không phải “không bao giờ tan”.</p>
+    <p class="en center lead">A batch that fails is not sold. The tablet still dissolves with water, wet hands included, so the promise is “dry in your bag”, not “never melts”.</p>
+  </div>
+</section>
+
+<section id="inside" aria-labelledby="h-inside">
+  <div class="wrap">
+    <div class="eyebrow stack"><span class="vi">Thành phần</span><span class="en">Ingredients</span></div>
+    <h2 id="h-inside" class="stack"><span class="vi">Bên trong viên Odovira</span><span class="en">What is inside</span></h2>
+    <p class="vi lead">Công thức đang được phát triển. Danh sách đầy đủ sẽ nằm trên nhãn và mã QR. Nguồn gốc nguyên liệu dưới đây là thiết kế của nhóm, chưa có nhà cung cấp.</p>
+    <p class="en lead">The formula is in development. The full list will be on the label and the QR code. Ingredient origins below are the team's design, with no supplier yet.</p>
+    <div class="cards" style="margin-bottom:6px">
+      <article class="card"><div class="ph" style="margin-bottom:16px;aspect-ratio:16/10" role="img" aria-label="Chỗ đặt ảnh trà xanh / Green tea photo placeholder"><div><b>🍵</b><span class="vi">Ảnh lá trà xanh</span><br><span class="en">Green tea leaf photo</span></div></div><h3 class="stack"><span class="vi">Trà xanh, vị chính</span><span class="en">Green tea, the main flavour</span></h3><p class="vi">Thiết kế của nhóm dùng lá trà xanh Thái Nguyên để có vị trà nhận ra được. Nhà cung cấp chưa chốt.</p><p class="en">Our design uses Thai Nguyen green tea leaf for a taste you can recognise. No supplier is chosen yet.</p></article>
+      <article class="card"><div class="ph" style="margin-bottom:16px;aspect-ratio:16/10" role="img" aria-label="Chỗ đặt ảnh bạc hà / Mint photo placeholder"><div><b>🌿</b><span class="vi">Ảnh bạc hà Sa Pa</span><br><span class="en">Sa Pa mint photo</span></div></div><h3 class="stack"><span class="vi">Bạc hà, cho cảm giác mát</span><span class="en">Mint, for a cool feel</span></h3><p class="vi">Menthol từ tinh dầu bạc hà Sa Pa (thiết kế của nhóm) tạo cảm giác mát, vì nhiều bạn nói mát là sạch.</p><p class="en">Menthol from Sa Pa mint oil (the team's design) adds a cool feel, since many people read cool as clean.</p></article>
+      <article class="card"><div class="ph" style="margin-bottom:16px;aspect-ratio:16/10" role="img" aria-label="Chỗ đặt ảnh khoáng / Mineral photo placeholder"><div><b>🦷</b><span class="vi">Ảnh minh họa men răng</span><br><span class="en">Enamel illustration</span></div></div><h3 class="stack"><span class="vi">Hydroxyapatite, thay fluoride</span><span class="en">Hydroxyapatite, instead of fluoride</span></h3><p class="vi">Khoáng có trong men răng. Chúng mình nói thật về giới hạn của nó ở bảng bên dưới.</p><p class="en">A mineral found in tooth enamel. We are honest about its limits in the table below.</p></article>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th><span class="vi">Thành phần</span><span class="en">Ingredient</span></th><th><span class="vi">Vai trò</span><span class="en">Role</span></th><th><span class="vi">Chúng mình chưa tuyên bố</span><span class="en">What we do not claim</span></th></tr></thead>
+        <tbody>
+          <tr><td><b>Hydroxyapatite</b></td><td><span class="vi">Khoáng giống thành phần men răng, dùng thay fluoride.</span><span class="en"> The mineral found in tooth enamel, used instead of fluoride.</span></td><td><span class="vi">Ngừa sâu răng. “Làm trắng” và “tạo màng bảo vệ” chỉ nói khi đã có kết quả kiểm nghiệm.</span><span class="en"> Cavity prevention. Whitening or a protective layer only once lab tests support it.</span></td></tr>
+          <tr><td><span class="vi">Lá trà xanh Thái Nguyên</span><span class="en"> Thai Nguyen green tea leaf</span></td><td><span class="vi">Vị chính, mùi trà.</span><span class="en"> Main flavour.</span></td><td><span class="vi">Tác dụng kháng khuẩn hay chống sâu răng của trà.</span><span class="en"> Antibacterial or anti-cavity effects of tea.</span></td></tr>
+          <tr><td><span class="vi">Menthol từ tinh dầu bạc hà Sa Pa</span><span class="en"> Menthol from Sa Pa mint oil</span></td><td><span class="vi">Cảm giác mát.</span><span class="en"> A cool feel.</span></td><td><span class="vi">Hơi thở thơm kéo dài số giờ.</span><span class="en"> Fresh breath for a set number of hours.</span></td></tr>
+          <tr><td>Xylitol</td><td><span class="vi">Vị ngọt.</span><span class="en"> Sweetness.</span></td><td><span class="vi">Giúp ngừa sâu răng.</span><span class="en"> Preventing cavities.</span></td></tr>
+          <tr><td>Ectoin</td><td><span class="vi">Chất giữ ẩm; vai trò chính xác do người làm công thức xác nhận.</span><span class="en"> A moisturiser; its exact role is for the formulator to confirm.</span></td><td><span class="vi">Chữa khô miệng hay bảo vệ nướu.</span><span class="en"> Treating dry mouth or protecting gums.</span></td></tr>
+          <tr><td>Peroxydone K30</td><td><span class="vi">Phức PVP và hydrogen peroxide, giải phóng peroxide khi gặp nước hoặc nước bọt.</span><span class="en"> A PVP and hydrogen peroxide complex that releases peroxide in water or saliva.</span></td><td><span class="vi">Làm trắng răng, khi chưa có kiểm nghiệm và số công bố; liều lượng cần được xác nhận.</span><span class="en"> Whitening, before lab tests and registration; the dose still has to be confirmed.</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="vi" style="margin-top:20px"><b>Vì sao không có fluoride?</b> Odovira dùng hydroxyapatite thay fluoride và không tuyên bố ngừa sâu răng, vì bằng chứng về điều đó còn mỏng. Vì vậy ở nhà bạn vẫn nên dùng kem tuýp bạn tin dùng. Odovira không phải thuốc.</p>
+    <p class="en"><b>Why no fluoride?</b> Odovira uses hydroxyapatite instead and does not claim to prevent cavities, because the evidence for that is thin. So keep the tube you trust at home. Odovira is not a medicine.</p>
+  </div>
+</section>
+
+<section class="alt" aria-labelledby="h-use">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow stack"><span class="vi">Cách dùng</span><span class="en">How to use</span></div>
+      <h2 id="h-use" class="stack"><span class="vi">Ba bước, không cần tuýp</span><span class="en">Three steps, no tube</span></h2>
+    </div>
+    <ol class="steps">
+      <li><h3 class="stack"><span class="vi">Nhai một viên</span><span class="en">Chew one tablet</span></h3><p class="vi">Lắc ra một viên từ hộp, nhai nhẹ cho viên vỡ ra.</p><p class="en">Shake one tablet out of the jar and chew it lightly.</p></li>
+      <li><h3 class="stack"><span class="vi">Chải với bàn chải ướt</span><span class="en">Brush with a wet brush</span></h3><p class="vi">Viên tan thành bọt khi gặp nước bọt hoặc nước. Chải như bình thường.</p><p class="en">It melts into foam with saliva or water. Brush as usual.</p></li>
+      <li><h3 class="stack"><span class="vi">Súc miệng</span><span class="en">Rinse</span></h3><p class="vi">Một ngày hai viên; hộp 60 viên dùng được khoảng một tháng.</p><p class="en">Two tablets a day; a 60-tablet jar lasts about a month.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="try" aria-labelledby="h-try">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow stack"><span class="vi">Thử trước khi mua</span><span class="en">Try before you buy</span></div>
+      <h2 id="h-try" class="stack"><span class="vi">Thử một viên, mang về hai viên</span><span class="en">Try one, take two home</span></h2>
+      <p class="vi">Hơn một nửa số bạn chúng mình hỏi chưa từng nghe tới viên đánh răng (25 trên 45), nên chúng mình muốn bạn thử trước khi trả tiền. Mẫu thử tại pop-up và cửa hàng đối tác là miễn phí.</p>
+      <p class="en">More than half the people we asked had never heard of toothpaste tablets (25 of 45), so we want you to try before you pay. Trial samples at pop-ups and partner stores are free.</p>
+      <span class="chip warn stack"><span class="vi">Lịch ví dụ, chưa cố định</span><span class="en">Example schedule, not fixed</span></span>
+      <ul>
+        <li><span class="vi">Ngày 20/3/2028 (Ngày Sức khỏe Răng miệng Thế giới): một quầy tại trường.</span><span class="en"> 20 March 2028 (World Oral Health Day): one campus stall.</span></li>
+        <li><span class="vi">Hai tuần bữa trưa ngày thường tại 4 quán đối tác, từ 3/1/2028.</span><span class="en"> Two weeks of weekday lunches at 4 partner eateries from 3 January 2028.</span></li>
+      </ul>
+    </div>
+    <div class="ph" role="img" aria-label="Chỗ đặt ảnh quầy thử / Placeholder for a pop-up photo"><div><b>🧳</b><span class="vi">Ảnh quầy vali dùng thử</span><br><span class="en">Suitcase stall photo</span></div></div>
+  </div>
+</section>
+
+<section class="alt" id="preorder" aria-labelledby="h-pre">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow stack"><span class="vi">Đặt trước</span><span class="en">Pre-order</span></div>
+      <h2 id="h-pre" class="stack"><span class="vi">Chưa trả tiền thì chưa sản xuất. Chưa đăng ký thì chưa bán.</span><span class="en">Nothing is made until it is paid for. Nothing is sold until it is registered.</span></h2>
+      <ol class="timeline">
+        <li><span class="dot">1</span><div class="stack"><span class="vi">Bạn đặt trước và thanh toán gói Starter.</span><span class="en">You pre-order and pay for the Starter.</span></div></li>
+        <li><span class="dot">2</span><div class="stack"><span class="vi">Đủ 100 đơn đã trả tiền, nhóm mới đặt lượt sản xuất đầu: 300 hộp.</span><span class="en">When 100 orders are paid, we make the first run: 300 boxes.</span></div></li>
+        <li><span class="dot">3</span><div class="stack"><span class="vi">Chỉ giao sau khi sản phẩm có số công bố mỹ phẩm.</span><span class="en">We deliver only after the cosmetic notification number is issued.</span></div></li>
+        <li><span class="dot">4</span><div class="stack"><span class="vi">Đơn của bạn ghi ngày giao dự kiến.</span><span class="en">Your order shows an expected delivery date.</span></div></li>
+        <li><span class="dot">5</span><div class="stack"><span class="vi">Giao trễ thì hoàn tiền đủ (đề xuất: sau 60 ngày kể từ ngày hẹn).</span><span class="en">If we are late, full refund (proposal: 60 days after the promised date).</span></div></li>
+      </ol>
+    </div>
+    <form class="demo" id="demo" novalidate>
+      <h3 class="stack"><span class="vi">Đăng ký đặt trước (demo)</span><span class="en">Pre-order form (demo)</span></h3>
+      <div class="two">
+        <div><label for="f-name"><span class="vi">Họ tên</span><span class="en">Name</span></label><input id="f-name" autocomplete="off"></div>
+        <div><label for="f-dist"><span class="vi">Quận / huyện</span><span class="en">District</span></label><input id="f-dist" autocomplete="off"></div>
+      </div>
+      <div class="two">
+        <div><label for="f-pack"><span class="vi">Gói</span><span class="en">Pack</span></label>
+          <select id="f-pack"><option data-vi="Starter · 119.000đ" data-en="Starter · 119,000 VND">Starter · 119.000đ</option><option data-vi="Refill · 85.000đ" data-en="Refill · 85,000 VND">Refill · 85.000đ</option></select></div>
+        <div><label for="f-recv"><span class="vi">Nhận hàng</span><span class="en">Receive</span></label>
+          <select id="f-recv"><option data-vi="Giao tận nhà" data-en="Delivery to my address">Giao tận nhà</option><option data-vi="Nhận tại điểm hẹn" data-en="Pick-up point">Nhận tại điểm hẹn</option></select></div>
+      </div>
+      <button class="btn stack" type="submit"><span class="vi">Đặt trước</span><span class="en">Pre-order</span></button>
+      <div class="msg" id="msg" role="status"><span class="vi">Đây là bản demo cho bài tập lớp: không có đơn hàng hay thanh toán nào được ghi nhận, và dữ liệu không được gửi đi đâu cả.</span><span class="en"> Demo for a class project: no order or payment is taken, and nothing is sent anywhere.</span></div>
+      <p class="fine" style="margin:0"><span class="vi">Không có ô thẻ hay tài khoản ngân hàng ở đây.</span><span class="en"> There are no card or bank fields here.</span></p>
+    </form>
+  </div>
+</section>
+
+<section id="help" aria-labelledby="h-help">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow stack"><span class="vi">Hỗ trợ</span><span class="en">Help</span></div>
+      <h2 id="h-help" class="stack"><span class="vi">Giao hàng, nhận hàng, đổi trả</span><span class="en">Delivery, pick-up and exchange</span></h2>
+    </div>
+    <div class="cards">
+      <div class="card"><h3 class="stack"><span class="vi">Giao hàng</span><span class="en">Delivery</span></h3><p class="vi">Starter giao toàn quốc, có mã vận đơn, phí giao nằm trong giá 119.000đ. Refill giao miễn phí từ 2 túi mỗi đơn.</p><p class="en">The Starter ships across Vietnam with tracking, delivery included in 119,000 VND. Refill ships free from 2 pouches per order.</p></div>
+      <div class="card"><h3 class="stack"><span class="vi">Nhận tại điểm hẹn</span><span class="en">Pick-up points</span></h3><p class="vi">Ký túc xá, cổng trường, quán đối tác. Khoảng 100 đơn đầu, nhóm tự giao tận tay để gặp bạn.</p><p class="en">Dorms, campus gates, partner cafes. For the first 100 or so orders, the team hand-delivers to meet you.</p></div>
+      <div class="card"><h3 class="stack"><span class="vi">Đổi trả</span><span class="en">Exchange</span></h3><p class="vi">Viên vỡ hoặc ẩm khi nhận thì đổi: gửi ảnh qua kênh nhắn tin của nhóm.</p><p class="en">Tablets broken or damp on arrival are exchanged: send a photo through our chat channel.</p></div>
+      <div class="card"><h3 class="stack"><span class="vi">Hỏi cách dùng</span><span class="en">Questions on use</span></h3><p class="vi">Một kênh nhắn tin để hỏi cách dùng. Chúng mình không tư vấn y tế. Nhắc nhẹ vào ngày 2, 6 và 25 sau khi nhận hàng.</p><p class="en">One chat channel for usage questions. We do not give medical advice. Gentle reminders on day 2, 6 and 25 after delivery.</p></div>
+    </div>
+
+    <h2 class="stack" style="margin-top:56px"><span class="vi">Câu hỏi thường gặp</span><span class="en">Frequently asked questions</span></h2>
+    <details><summary><span class="stack"><span class="vi">Viên có làm sạch như kem không?</span><span class="en">Does it clean as well as paste?</span></span></summary><div class="ans"><p class="vi">Chúng mình chưa biết chắc: 23 trên 45 bạn cũng lo điều này. Viên chưa được kiểm nghiệm, nên nhóm sẽ cho dùng thử miễn phí trước khi bạn mua và chỉ nói điều nhãn chứng minh được.</p><p class="en">We cannot say for sure yet: 23 of 45 people share this worry. The tablet is not yet tested, so we let you try it free before you buy and only say what the label can prove.</p></div></details>
+    <details><summary><span class="stack"><span class="vi">Viên có an toàn không?</span><span class="en">Is it safe?</span></span></summary><div class="ans"><p class="vi">Mọi thành phần sẽ ghi trên nhãn và mã QR, và sản phẩm chỉ bán sau khi có số công bố mỹ phẩm. Công thức chưa chốt và chưa kiểm nghiệm, và 23 trên 45 bạn nói họ lo về an toàn. Vì vậy chúng mình nói rõ từng thành phần trong bảng ở trên.</p><p class="en">Every ingredient goes on the label and QR code, and nothing is sold before the cosmetic notification number. The formula is not final or tested, and 23 of 45 people say they worry about safety, so we spell out each ingredient in the table above.</p></div></details>
+    <details><summary><span class="stack"><span class="vi">Vì sao không có fluoride?</span><span class="en">Why no fluoride?</span></span></summary><div class="ans"><p class="vi">Nhóm chọn hydroxyapatite, khoáng có trong men răng. Chúng mình không tuyên bố ngừa sâu răng vì bằng chứng còn mỏng, nên Odovira đi cùng kem tuýp ở nhà.</p><p class="en">We chose hydroxyapatite, a mineral found in tooth enamel. We do not claim cavity prevention because the evidence is thin, so Odovira sits beside your tube at home.</p></div></details>
+    <details><summary><span class="stack"><span class="vi">Trời ẩm viên có mềm ra không?</span><span class="en">Will it go soft in humid weather?</span></span></summary><div class="ans"><p class="vi">Đó là tiêu chuẩn đầu tiên khi chọn xưởng: để hở 24 giờ ở 30°C và độ ẩm 75% vẫn khô. Đây là yêu cầu, chưa phải kết quả thử. Hộp kín có gói hút ẩm, và lô nào không đạt thì không bán.</p><p class="en">It is the first standard we set when choosing a factory: dry after 24 hours open at 30°C and 75% humidity. That is a requirement, not a test result. The jar is sealed with a desiccant sachet, and a failing batch is not sold.</p></div></details>
+    <details><summary><span class="stack"><span class="vi">Một hộp dùng được bao lâu?</span><span class="en">How long does a box last?</span></span></summary><div class="ans"><p class="vi">Hộp 60 viên dùng khoảng một tháng nếu chải hai lần mỗi ngày. Nếu bạn chỉ dùng khi đi xa, 74 viên của Starter dùng được rất lâu.</p><p class="en">A 60-tablet jar lasts about a month at two brushings a day. If you only use it on trips, the Starter's 74 tablets last a long time.</p></div></details>
+    <details><summary><span class="stack"><span class="vi">Tôi có thể chỉ dùng khi đi xa không?</span><span class="en">Can I use it only on trips?</span></span></summary><div class="ans"><p class="vi">Được. Đó cũng là cách nhiều bạn trả lời khảo sát nói sẽ dùng (20 trên 45). Hộp du lịch 14 viên để sẵn trong túi, còn ở nhà bạn dùng tuýp như cũ.</p><p class="en">Yes. That is how 20 of 45 survey respondents said they would use it. The 14-tablet travel box can stay packed in your bag, and at home you keep your tube.</p></div></details>
+  </div>
+</section>
+
+<section class="alt" aria-labelledby="h-team">
+  <div class="wrap center">
+    <div class="eyebrow stack"><span class="vi">Đội ngũ</span><span class="en">The team</span></div>
+    <h2 id="h-team" class="stack"><span class="vi">Kings and Queens</span><span class="en">Kings and Queens</span></h2>
+    <p class="vi lead">Một nhóm sinh viên sáu người, chia sáu ban: Chiến lược; Tài chính và Hành chính; Sản phẩm và Vận hành; Marketing và Thương hiệu; Bán hàng và Khách hàng; Đối ngoại và Đối tác.</p>
+    <p class="en lead">A student team of six in six departments: Strategy; Finance and Administration; Product and Operations; Marketing and Brand; Sales and Customer; External Relations and Partnerships.</p>
+  </div>
+</section>
+
+</div><!-- /home -->
+
+<!-- ================= STORY ================= -->
+<div class="page" id="page-story">
+
+<section class="story-hero">
+  <div class="wrap">
+    <div class="eyebrow stack"><span class="vi">Câu chuyện thương hiệu</span><span class="en">Our brand story</span></div>
+    <h1 class="stack"><span class="vi">Odovira: viên nhỏ cho người hay đi</span><span class="en">Odovira: a small tablet for people on the move</span></h1>
+    <p class="vi lead" style="margin:0 auto">Gọn túi người đi. Xanh đất người Việt.</p>
+    <p class="en lead" style="margin:0 auto">Light on your pack, green on Vietnam's track.</p>
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="wrap split">
+    <div>
+      <div class="num">01</div>
+      <h2 class="stack"><span class="vi">Một chiếc túi xếp vội</span><span class="en">A bag packed in a hurry</span></h2>
+      <p class="vi">Câu chuyện bắt đầu ở chỗ mà ai cũng từng đứng: sát giờ đi, vali gần đầy, và bạn tự hỏi mình đã bỏ kem đánh răng vào chưa. Nhóm chúng mình là sinh viên ở TP.HCM, hay đi ngắn ngày, ở ký túc xá, đi tập. Chúng mình hỏi 45 bạn. 39 bạn từng ngủ lại qua đêm trong 12 tháng qua, và 19 trong số đó đã quên mang kem.</p>
+      <p class="en">The story starts where everyone has stood: close to departure, the suitcase nearly full, and you wonder if the toothpaste is in. We are students in Ho Chi Minh City who take short trips, live in dorms and go to the gym. We asked 45 people. 39 had stayed overnight somewhere in the past 12 months, and 19 of them had forgotten their toothpaste.</p>
+      <p class="fine"><span class="vi">Khảo sát của nhóm, tháng 12/2026, mẫu thuận tiện, không đại diện cho cả thị trường.</span><span class="en"> Team survey, Dec 2026, convenience sample, not representative of the whole market.</span></p>
+    </div>
+    <div class="ph" role="img" aria-label="Chỗ đặt ảnh / Photo placeholder"><div><b>🧳</b><span class="vi">Ảnh vali đang xếp</span><br><span class="en">Photo: a suitcase being packed</span></div></div>
+  </div>
+</section>
+
+<section class="chapter alt">
+  <div class="wrap split rev">
+    <div>
+      <div class="num">02</div>
+      <h2 class="stack"><span class="vi">Cái tên đi theo con đường</span><span class="en">A name that follows the road</span></h2>
+      <p class="vi">“Odovira” là một từ nhóm đặt ra. <i>Odo-</i> lấy từ chữ Hy Lạp <i>hodos</i>, nghĩa là con đường, chuyến đi, như trong “odometer”. <i>-vira</i> gợi chữ Latin <i>viridis</i>, nghĩa là xanh. Con đường và màu xanh, đúng với người hay đi và với vị trà xanh của viên.</p>
+      <p class="en">“Odovira” is a word we made up. <i>Odo-</i> comes from the Greek <i>hodos</i>, road or journey, as in “odometer”. <i>-vira</i> echoes the Latin <i>viridis</i>, green. A road and a colour of green, for people on the move and for the green-tea taste of the tablet.</p>
+    </div>
+    <div class="ph" role="img" aria-label="Chỗ đặt ảnh logo / Logo placeholder"><div><b>Odovira</b><span class="vi">Chỗ đặt logo và bảng màu</span><br><span class="en">Logo and palette placeholder</span></div></div>
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="wrap">
+    <div class="num">03</div>
+    <h2 class="stack"><span class="vi">Ý tưởng: một viên nén chắc</span><span class="en">The idea: a hard tablet</span></h2>
+    <p class="vi lead">Kem trong tuýp có thể bị bóp ra khi vali bị đè hoặc khi nắp không đóng kỹ. Đó là rủi ro vốn có của tuýp, và nhiều người lo về nó. Một viên nén chắc thì không thể bị bóp ra như vậy.</p>
+    <p class="en lead">Paste in a tube can be squeezed out when a suitcase is pressed or a cap is loose. That is a risk built into the tube, and many people worry about it. A hard tablet cannot be squeezed out that way.</p>
+    <blockquote class="pull stack"><span class="vi">Khô trong túi, tan trong miệng.</span><span class="en">Dry in your bag. Melts in your mouth.</span></blockquote>
+    <p class="vi">Đó là lời hứa của sản phẩm. Vế đầu là chuyện của chiếc túi: viên khô, hộp kín, gói hút ẩm. Vế sau là chuyện của cái miệng: viên tan khi gặp nước bọt hoặc nước và tạo bọt khi bạn chải răng, nên không ai nhầm nó với kẹo.</p>
+    <p class="en">That is the product promise. The first half is about the bag: a dry tablet, a sealed jar, a desiccant sachet. The second half is about the mouth: the tablet melts with saliva or water and foams as you brush, so nobody mistakes it for candy.</p>
+    <p class="vi">Chúng mình cũng nói rõ giới hạn. Tay ướt ở phòng gym hay hồ bơi sẽ làm viên bắt đầu tan, nên lời hứa là “khô trong túi”, không phải “không bao giờ tan”. Những tiêu chuẩn như độ mài mòn không quá 1,0% là yêu cầu chúng mình đặt cho xưởng; hôm nay chúng chưa phải kết quả thử.</p>
+    <p class="en">We are also clear about the limits. Wet hands at the gym or pool will start the tablet dissolving, so the promise is “dry in your bag”, not “never melts”. Standards such as friability not above 1.0% are what we ask of the manufacturer; today they are not test results.</p>
+  </div>
+</section>
+
+<section class="chapter alt">
+  <div class="wrap split">
+    <div>
+      <div class="num">04</div>
+      <h2 class="stack"><span class="vi">Nói thật về từng thành phần</span><span class="en">Honest about every ingredient</span></h2>
+      <p class="vi">Khi hỏi các bạn điều gì làm mình ngần ngại, hai câu trả lời đứng đầu giống nhau: không chắc sạch bằng kem, và lo về an toàn (23 trên 45 bạn mỗi câu). Vì vậy chúng mình chọn nói thật thay vì nói to: nhãn và mã QR ghi đủ thành phần, và chúng mình chỉ nói điều nhãn chứng minh được.</p>
+      <p class="en">When we asked what makes people hesitate, the top two answers were the same: not sure it cleans as well as paste, and worry about safety (23 of 45 each). So we chose to be honest rather than loud: the label and QR code list every ingredient, and we only say what the label can prove.</p>
+      <p class="vi">Odovira dùng hydroxyapatite, khoáng có trong men răng, thay cho fluoride. Chúng mình không hứa ngừa sâu răng. Ở nhà, bạn vẫn dùng tuýp bạn tin dùng.</p>
+      <p class="en">Odovira uses hydroxyapatite, a mineral found in tooth enamel, instead of fluoride. We do not promise cavity prevention. At home, you keep using the tube you trust.</p>
+    </div>
+    <div class="ph" role="img" aria-label="Chỗ đặt ảnh nhãn / Label placeholder"><div><b>QR</b><span class="vi">Ảnh nhãn và mã QR thành phần</span><br><span class="en">Label and ingredient QR photo</span></div></div>
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="wrap split rev">
+    <div>
+      <div class="num">05</div>
+      <h2 class="stack"><span class="vi">Vị trà xanh, hộp tái chế</span><span class="en">Green tea taste, recycled jar</span></h2>
+      <p class="vi">Vị chính của Odovira là trà xanh, thêm một chút bạc hà cho cảm giác mát. Khảo sát cho thấy nhiều bạn chọn bạc hà hơn (38 trên 45 bạn chọn bạc hà, 16 chọn trà xanh), nhưng nhóm vẫn giữ trà xanh làm vị chính và sẽ hỏi lại bạn ở các buổi dùng thử.</p>
+      <p class="en">Odovira's main flavour is green tea, with a little mint for a cool feel. In our survey more people chose mint (38 of 45 against 16 for green tea), but the team keeps green tea as the main flavour and will ask you again at trials.</p>
+      <p class="vi">Hộp đựng làm từ nhựa tái chế, một cam kết của nhóm. Chúng mình không gọi đó là “không nhựa”, vì hộp vẫn là nhựa.</p>
+      <p class="en">The jar is made from recycled plastic, a commitment from the team. We do not call it “plastic-free”, because it is still plastic.</p>
+    </div>
+    <div class="ph" role="img" aria-label="Chỗ đặt ảnh hộp / Jar photo placeholder"><div><b>🍵</b><span class="vi">Ảnh hộp và vị trà xanh</span><br><span class="en">Jar and green tea photo</span></div></div>
+  </div>
+</section>
+
+<section class="chapter alt">
+  <div class="wrap">
+    <div class="num">06</div>
+    <h2 class="stack"><span class="vi">Ở nhà dùng tuýp, ra ngoài mang Odovira</span><span class="en">Tube at home, Odovira when you go out</span></h2>
+    <p class="vi lead">Odovira không đòi bạn bỏ kem tuýp. Chỉ 7 trên 45 bạn sẵn sàng chuyển hẳn sang viên; 20 bạn chỉ dùng viên khi đi xa và 12 bạn dùng cả hai. Vì vậy chúng mình bắt đầu từ chuyến đi, và ai thấy hợp thì dùng thêm ở nhà. Starter có sẵn hộp du lịch 14 viên đi kèm trong giá, để cố định trong túi hoặc vali.</p>
+    <p class="en lead">Odovira does not ask you to give up your tube. Only 7 of 45 people would switch fully; 20 would use tablets only when travelling and 12 would use both. So we start from the trip, and if you like it, you can use it at home too. The Starter has a 14-tablet travel box included in the price, to stay packed in your bag or suitcase.</p>
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="wrap split">
+    <div>
+      <div class="num">07</div>
+      <h2 class="stack"><span class="vi">Chúng mình là ai, và bước tiếp theo</span><span class="en">Who we are, and what comes next</span></h2>
+      <p class="vi">Chúng mình là Kings and Queens, một nhóm sinh viên sáu người. Odovira hôm nay là ý tưởng khởi nghiệp trong một bài tập lớp: chưa có xưởng, chưa có báo giá, chưa có số công bố. Chúng mình thấy ba điều cần chứng minh trước khi hứa thêm gì: xưởng ép được viên với giá chạy được, công thức được phòng kiểm nghiệm xác nhận, và khách chịu trả nhiều hơn tuýp và quay lại mua.</p>
+      <p class="en">We are Kings and Queens, a student team of six. Today Odovira is a business concept for a class assignment: no factory, no quote, no registration yet. Three things have to be proved before we promise more: a factory can press the tablet at a workable cost, a lab confirms the formula, and customers pay more than for a tube and come back.</p>
+      <p class="vi">Mọi bước đều đi từng bước nhỏ: thử miễn phí, đặt trước, rồi mới sản xuất.</p>
+      <p class="en">Every step is small: try it free, pre-order, then make it.</p>
+    </div>
+    <div class="ph" role="img" aria-label="Chỗ đặt ảnh nhóm / Team photo placeholder"><div><b>👥</b><span class="vi">Ảnh nhóm Kings and Queens</span><br><span class="en">Kings and Queens team photo</span></div></div>
+  </div>
+</section>
+
+<section class="dark signoff">
+  <div class="wrap">
+    <h2 class="usp-quote stack"><span class="vi">Gọn túi người đi.<br>Xanh đất người Việt.</span><span class="en">Light on your pack,<br>green on Vietnam's track.</span></h2>
+    <p class="vi">Khô trong túi, tan trong miệng.</p>
+    <p class="en">Dry in your bag. Melts in your mouth.</p>
+    <p><a class="btn stack" href="#preorder" data-nav="preorder"><span class="vi">Đặt trước gói Starter (demo)</span><span class="en">Pre-order the Starter (demo)</span></a></p>
+  </div>
+</section>
+
+</div><!-- /story -->
+
+</main>
+
+<section class="dark" aria-labelledby="h-news" style="padding:48px 0">
+  <div class="wrap center">
+    <h2 id="h-news" class="stack" style="font-size:1.6rem"><span class="vi">Nhận tin khi Odovira mở đặt trước</span><span class="en">Get a note when Odovira opens pre-orders</span></h2>
+    <form class="demo" id="news" novalidate style="max-width:560px;margin:18px auto 0;background:transparent;border:0;padding:0;display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+      <label for="n-mail" style="position:absolute;left:-999px"><span class="vi">Email</span><span class="en">Email</span></label>
+      <input id="n-mail" type="text" inputmode="email" placeholder="Email" data-vi="Email của bạn" data-en="Your email" style="flex:1 1 260px" autocomplete="off">
+      <button class="btn" type="submit"><span class="vi">Đăng ký (demo)</span><span class="en">Sign up (demo)</span></button>
+    </form>
+    <p class="fine" id="n-msg" role="status" style="display:none;margin-top:12px"><span class="vi">Bản demo: không có email nào được lưu hay gửi đi.</span><span class="en"> Demo: no email is saved or sent.</span></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Odovira</h4>
+        <p class="vi">Gọn túi người đi. Xanh đất người Việt.</p>
+        <p class="en">Light on your pack, green on Vietnam's track.</p>
+      </div>
+      <div>
+        <h4><span class="vi">Khám phá</span><span class="en">Explore</span></h4>
+        <ul>
+          <li><a href="#story" data-go="story"><span class="vi">Câu chuyện thương hiệu</span><span class="en">Our story</span></a></li>
+          <li><a href="#products" data-nav="products"><span class="vi">Sản phẩm</span><span class="en">Products</span></a></li>
+          <li><a href="#inside" data-nav="inside"><span class="vi">Thành phần</span><span class="en">Ingredients</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span class="vi">Hỗ trợ</span><span class="en">Help</span></h4>
+        <ul>
+          <li><a href="#help" data-nav="help"><span class="vi">Giao hàng và đổi trả</span><span class="en">Delivery and exchange</span></a></li>
+          <li><a href="#help" data-nav="help"><span class="vi">Câu hỏi thường gặp</span><span class="en">FAQ</span></a></li>
+          <li><a href="#preorder" data-nav="preorder"><span class="vi">Đặt trước</span><span class="en">Pre-order</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4><span class="vi">Liên hệ</span><span class="en">Contact</span></h4>
+        <p class="vi">Kênh nhắn tin: [nhóm điền sau]</p>
+        <p class="en">Chat channel: [team to add]</p>
+      </div>
+    </div>
+    <div class="legal">
+      <p class="vi">Odovira là ý tưởng khởi nghiệp của sinh viên cho bài thuyết trình Dragon's Den môn GCS6 (12/2026). Đây không phải cửa hàng thật và không có sản phẩm nào được bán.</p>
+      <p class="en">Odovira is a student business concept for the GCS6 Dragon's Den pitch (Dec 2026). It is not a real store and no products are sold.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var body=document.body;
+  function setLang(m){
+    if(m!=='en')m='vi';
+    body.setAttribute('data-lang',m);
+    document.documentElement.lang=m;
+    document.querySelectorAll('.seg button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-set')===m?'true':'false')});
+    document.querySelectorAll('option[data-vi]').forEach(function(o){o.textContent=o.getAttribute('data-'+m)});
+    document.querySelectorAll('input[data-vi]').forEach(function(i){i.placeholder=i.getAttribute('data-'+m)});
+    try{localStorage.setItem('odovira-lang',m)}catch(e){}
+  }
+  document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-set'))})});
+  var saved='vi';try{saved=localStorage.getItem('odovira-lang')||'vi'}catch(e){}
+  setLang(saved);
+
+  var home=document.getElementById('page-home'),story=document.getElementById('page-story');
+  function route(){
+    var h=(location.hash||'#home').slice(1);
+    if(h==='story'){
+      home.classList.remove('on');story.classList.add('on');window.scrollTo(0,0);
+    }else{
+      story.classList.remove('on');home.classList.add('on');
+      var el=h&&h!=='home'?document.getElementById(h):null;
+      if(el){el.scrollIntoView()}else{window.scrollTo(0,0)}
+    }
+    document.querySelectorAll('nav a').forEach(function(a){
+      var t=a.getAttribute('href').slice(1);
+      if(t===h||(t==='home'&&!h)){a.setAttribute('aria-current','page')}else{a.removeAttribute('aria-current')}
+    });
+  }
+  window.addEventListener('hashchange',route);
+  route();
+
+  document.getElementById('news').addEventListener('submit',function(e){e.preventDefault();document.getElementById('n-msg').style.display='block'});
+  document.getElementById('demo').addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('msg').classList.add('show');
+  });
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
